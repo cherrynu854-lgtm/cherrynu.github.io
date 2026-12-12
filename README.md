@@ -22,4 +22,4 @@
 * Personal development, lifelong learning, and improving communication skills.
 
 # Contact Info
-* [Web Page]() 
+* [Web Page](cherrynu.github.io) 
